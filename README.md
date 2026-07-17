@@ -49,23 +49,14 @@ Soy **Juan Fabritzzio Pescoran Angulo**, Ingeniero de Software en formación y p
 
 <div align="center">
 
-<!-- Si el servidor público falla, reemplaza 'github-readme-stats.vercel.app' por tu instancia propia -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JuanPescoran&show_icons=true&theme=react&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=2783DE&icon_color=2783DE&cache_seconds=1800"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanPescoran&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0d1117&title_color=2783DE&cache_seconds=1800"/>
+![Profile Details](./profile-summary-card-output/react/0-profile-details.svg)
 
-</div>
+![Repos per Language](./profile-summary-card-output/react/1-repos-per-language.svg)
+![Most Commit Language](./profile-summary-card-output/react/2-most-commit-language.svg)
 
-<div align="center">
+![Stats](./profile-summary-card-output/react/3-stats.svg)
+![Productive Time](./profile-summary-card-output/react/4-productive-time.svg)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=JuanPescoran&theme=react&hide_border=true&background=0D1117&ring=2783DE&fire=2783DE&currStreakLabel=2783DE)](https://git.io/streak-stats)
 
 </div>
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=JuanPescoran&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
-<!-- ===================== FOOTER BANNER ===================== -->
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a5fa0,100:2783DE&height=120&section=footer)
