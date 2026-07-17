@@ -1,4 +1,4 @@
-name: GitHub Profile Summary Cards
+name: GitHub-Profile-3D-Contrib
 on:
   schedule:
     - cron: "0 18 * * *"
@@ -10,8 +10,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: vn7n24fzkq/github-profile-summary-cards@main
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: $ secrets.GITHUB_TOKEN 
-        with:
           USERNAME: $ github.repository_owner 
