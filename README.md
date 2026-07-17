@@ -69,6 +69,8 @@ Soy **Juan Fabritzzio Pescoran Angulo**, Ingeniero de Software en formación y p
 
 ---
 
+![3D Contributions](./profile-3d-contrib/profile-night-rainbow.svg)
+
 ## 🌟 Proyectos destacados
 
 - 🧩 **[context-mapping-cml-starter-kit](https://github.com/JuanPescoran/context-mapping-cml-starter-kit)** — Kit de arranque para Context Mapping con CML (Domain-Driven Design).
