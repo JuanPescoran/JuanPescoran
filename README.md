@@ -49,38 +49,21 @@ Soy **Juan Fabritzzio Pescoran Angulo**, Ingeniero de Software en formación y p
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JuanPescoran&show_icons=true&theme=react&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=2783DE&icon_color=2783DE"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanPescoran&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0d1117&title_color=2783DE"/>
+<!-- Si el servidor público falla, reemplaza 'github-readme-stats.vercel.app' por tu instancia propia -->
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JuanPescoran&show_icons=true&theme=react&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=2783DE&icon_color=2783DE&cache_seconds=1800"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanPescoran&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0d1117&title_color=2783DE&cache_seconds=1800"/>
 
 </div>
 
-<!-- ===================== STREAK STATS ===================== -->
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=JuanPescoran&theme=react&hide_border=true&background=0D1117&ring=2783DE&fire=2783DE&currStreakLabel=2783DE)](https://git.io/streak-stats)
 
 </div>
 
-<!-- ===================== TROPHIES ===================== -->
 <div align="center">
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=JuanPescoran&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 🌟 Proyectos destacados
-
-- 🧩 **[context-mapping-cml-starter-kit](https://github.com/JuanPescoran/context-mapping-cml-starter-kit)** — Kit de arranque para Context Mapping con CML (Domain-Driven Design).
-- 🏗️ **[structurizr-teemo-solutions](https://github.com/JuanPescoran/structurizr-teemo-solutions)** — Modelado de arquitectura como código con Structurizr.
-
----
-
-<!-- ===================== 3D CONTRIB CALENDAR (requiere GitHub Action) ===================== -->
-<div align="center">
-
-![3D Contributions](./profile-3d-contrib/profile-night-rainbow.svg)
 
 </div>
 
