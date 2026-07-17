@@ -1,8 +1,8 @@
 name: GitHub Profile Summary Cards
 on:
   schedule:
-    - cron: "0 18 * * *"   # actualiza diario a las 18:00 UTC
-  workflow_dispatch:        # permite ejecutarlo manualmente
+    - cron: "0 18 * * *"
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
