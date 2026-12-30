@@ -1,0 +1,30 @@
+name: cielo
+# Dibuja el cielo del perfil con mis datos públicos y lo guarda aquí mismo.
+on:
+  schedule:
+    - cron: '23 11 * * *' # 6:23 en Lima
+  workflow_dispatch:
+  push:
+    branches: [master, cielo]
+    paths: ['cielo/*.py', 'cielo/planetas/**', '.github/workflows/cielo.yml']
+permissions: {}
+concurrency:
+  group: cielo-${{ github.ref }}
+jobs:
+  dibujar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Pedir los datos y dibujar
+        run: python3 cielo/cielo.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Guardar si cambió
+        run: |
+          git add -A README.md EN.md cielo
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'El cielo de hoy'
+          git push
