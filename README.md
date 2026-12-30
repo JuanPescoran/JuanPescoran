@@ -1,82 +1,88 @@
-<!-- ===================== HEADER BANNER ===================== -->
-<div align="center">
+[![Juan Pescoran. La Tierra de noche, vista desde el espacio.](img/cielo.webp)](https://juanpescoran.vercel.app/)
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:2783DE,100:1a5fa0&height=200&section=header&text=Juan%20Pescoran&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Platform%20Engineering%20%7C%20DevOps&descAlignY=58&descSize=18)
+**Construyo agentes de IA, les pongo límites y mido si de verdad ayudan.** Busco equipo para la próxima hackatón: [mi página](https://juanpescoran.vercel.app/) · [escríbeme](https://juanpescoran.vercel.app/?lang=es#contacto) · [LinkedIn](https://www.linkedin.com/in/juanpescoran)
 
-<!-- ===================== TYPING SVG ===================== -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=2783DE&center=true&vCenter=true&width=650&lines=Software+Engineer+%40+BCP;Platform+Engineering+%7C+Continuous+Testing;Java+%7C+Python+%7C+CI%2FCD+%7C+Automation;Always+learning%2C+always+building.)](https://git.io/typing-svg)
+*[In English](#in-english)*
 
-<!-- ===================== PROFILE VIEWS + BADGES ===================== -->
-![Profile Views](https://komarev.com/ghpvc/?username=JuanPescoran&label=Profile%20views&color=2783DE&style=flat)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juanpescoran)
-[![Gmail](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:fabritzziopescoran@gmail.com)
+## Seis proyectos que puedes abrir ahora
 
-</div>
+Nacieron como trabajos de grupo en la universidad. Los rehíce desde cero en una tarde, dirigiendo a varios agentes.
 
----
+<a href="https://juanpescoran.github.io/testigo/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/testigo-quieta.webp"><img align="left" width="110" height="110" src="img/testigo.webp" alt="Testigo"></picture></a>
 
-## 👋 Sobre mí
+**Testigo**<br>
+Dice si alguien tocó el historial de un lote de café, y en qué evento.<br>
+[Probarlo](https://juanpescoran.github.io/testigo/) · [Código](https://github.com/JuanPescoran/testigo)
 
-Soy **Juan Fabritzzio Pescoran Angulo**, Ingeniero de Software en formación y practicante en **Platform Engineering @ BCP**, dentro del squad de *Testing Continuo*. Me apasiona construir sistemas backend robustos, automatizar pipelines de CI/CD y aplicar diseño de dominio limpio.
+<br clear="left">
 
-- 🔭 Trabajando en automatización de pruebas, flujos agénticos y observabilidad
-- 🌱 Profundizando en arquitectura de software, DevOps y cloud
-- 🎯 Enfocado en calidad de datos, contratos de dominio y entregas auditables
-- 📫 Contáctame: **fabritzziopescoran@gmail.com**
+<a href="https://juanpescoran.github.io/devengo/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/devengo-quieta.webp"><img align="left" width="110" height="110" src="img/devengo.webp" alt="Devengo"></picture></a>
 
----
+**Devengo**<br>
+Te dice en qué fila de tu Excel se torció el bono, y qué error fue.<br>
+[Probarlo](https://juanpescoran.github.io/devengo/) · [Código](https://github.com/JuanPescoran/devengo)
 
-## 🛠️ Tech Stack
+<br clear="left">
 
-<div align="center">
+<a href="https://juanpescoran.github.io/cimiento/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/cimiento-quieta.webp"><img align="left" width="110" height="110" src="img/cimiento.webp" alt="Cimiento"></picture></a>
 
-![My Skills](https://skillicons.dev/icons?i=java,python,postgres,jenkins,githubactions,git,github,idea,pycharm&theme=dark)
+**Cimiento**<br>
+Para estudiar por partes: no abre un tema hasta que los de abajo están firmes.<br>
+[Probarlo](https://juanpescoran.github.io/cimiento/) · [Código](https://github.com/JuanPescoran/cimiento)
 
-<br>
+<br clear="left">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<a href="https://juanpescoran.github.io/un-disco-mas/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/un-disco-mas-quieta.webp"><img align="left" width="110" height="110" src="img/un-disco-mas.webp" alt="Un disco más"></picture></a>
 
-</div>
+**Un disco más**<br>
+Propone la próxima carga del gimnasio y da su motivo. El entrenador decide.<br>
+[Probarlo](https://juanpescoran.github.io/un-disco-mas/) · [Código](https://github.com/JuanPescoran/un-disco-mas)
 
----
+<br clear="left">
 
-## 📊 GitHub Analytics
+<a href="https://juanpescoran.github.io/atajo/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/atajo-quieta.webp"><img align="left" width="110" height="110" src="img/atajo.webp" alt="Atajo"></picture></a>
 
-<div align="center">
+**Atajo**<br>
+Te recomienda un videojuego y te muestra el camino. También publica cuándo pierde.<br>
+[Probarlo](https://juanpescoran.github.io/atajo/) · [Código](https://github.com/JuanPescoran/atajo)
 
-![Profile Details](./profile-summary-card-output/react/0-profile-details.svg)
+<br clear="left">
 
-![Repos per Language](./profile-summary-card-output/react/1-repos-per-language.svg)
-![Most Commit Language](./profile-summary-card-output/react/2-most-commit-language.svg)
+<a href="https://juanpescoran.github.io/tara/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/tara-quieta.webp"><img align="left" width="110" height="110" src="img/tara.webp" alt="Tara"></picture></a>
 
-![Stats](./profile-summary-card-output/react/3-stats.svg)
-![Productive Time](./profile-summary-card-output/react/4-productive-time.svg)
+**Tara**<br>
+Riega una planta por el peso de su maceta. Si duda del sensor, no riega y lo dice. Por ahora, con una maceta simulada.<br>
+[Probarlo](https://juanpescoran.github.io/tara/) · [Código](https://github.com/JuanPescoran/tara)
 
-<br>
+<br clear="left">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=JuanPescoran&theme=react&hide_border=true&background=0D1117&ring=2783DE&fire=2783DE&currStreakLabel=2783DE)](https://git.io/streak-stats)
+## En lo que sigo
 
-<br>
+- **[PGSO](https://github.com/PGSO-Workspace/pgso-sdk)**, mi tesis, hecha entre dos. Decide qué puede hacer un agente de voz antes de que lo haga. Con el límite solo en el prompt se ejecutaron 45 de 57 acciones restringidas; con PGSO, 0 de 59, en episodios simulados de texto. [Datos abiertos](https://doi.org/10.5281/zenodo.24413934).
+- **[Skills para agentes](https://github.com/JuanPescoran/skills)**. Ocho oficios que le enseño a un agente, cada uno con sus pruebas.
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JuanPescoran&theme=react-dark&bg_color=0d1117&color=2783DE&line=2783DE&point=ffffff&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+## Cuando algo sale mal, lo escribo
 
-</div>
-
----
-
-![3D Contributions](./profile-3d-contrib/profile-night-rainbow.svg)
-
-## 🌟 Proyectos destacados
-
-- 🧩 **[context-mapping-cml-starter-kit](https://github.com/JuanPescoran/context-mapping-cml-starter-kit)** — Kit de arranque para Context Mapping con CML (Domain-Driven Design).
-- 🏗️ **[structurizr-teemo-solutions](https://github.com/JuanPescoran/structurizr-teemo-solutions)** — Modelado de arquitectura como código con Structurizr.
+- [Todas las pruebas en verde y once fallos graves](https://juanpescoran.vercel.app/notas/once-fallos.html?lang=es)
+- [«Lo subo hoy» no es un permiso](https://juanpescoran.vercel.app/notas/lo-subo-hoy.html?lang=es)
 
 ---
 
-<!-- ===================== FOOTER BANNER ===================== -->
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a5fa0,100:2783DE&height=120&section=footer)
+## In English
+
+**I build AI agents, set their limits and measure whether they really help.** I’m looking for a team for the next hackathon: [my page](https://juanpescoran.vercel.app/?lang=en) · [write to me](https://juanpescoran.vercel.app/?lang=en#contacto).
+
+Six group projects from university that I rebuilt from scratch in one afternoon, directing several agents:
+
+- **[Testigo](https://juanpescoran.github.io/testigo/)**. Tells you whether someone altered the history of a batch of coffee, and in which event.
+- **[Devengo](https://juanpescoran.github.io/devengo/)**. Tells you which row of your spreadsheet broke the bond, and which mistake it was.
+- **[Cimiento](https://juanpescoran.github.io/cimiento/)**. For studying in parts: a topic opens only when the ones below hold.
+- **[Un disco más](https://juanpescoran.github.io/un-disco-mas/)**. Proposes the next gym load with its reason. The coach decides.
+- **[Atajo](https://juanpescoran.github.io/atajo/)**. Recommends a video game and shows you the path. It also publishes where it loses.
+- **[Tara](https://juanpescoran.github.io/tara/)**. Waters a plant by the weight of its pot. If it doubts the sensor, it doesn’t water and says so. For now, with a simulated pot.
+
+Also: [PGSO](https://github.com/PGSO-Workspace/pgso-sdk), my thesis, made by two people, which decides what a voice agent may do before it does it; and [eight skills for agents](https://github.com/JuanPescoran/skills).
+
+Two short notes: [every test green, and eleven serious failures](https://juanpescoran.vercel.app/notas/once-fallos.html?lang=en) and [“I’m shipping it today” is not a permission](https://juanpescoran.vercel.app/notas/lo-subo-hoy.html?lang=en).
+
+<sub>Tierra: imágenes de la NASA; nubes de Tom Patterson, shadedrelief.com.</sub>
