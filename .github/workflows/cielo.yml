@@ -5,7 +5,7 @@ on:
     - cron: '23 11 * * *' # 6:23 en Lima
   workflow_dispatch:
   push:
-    branches: [master, cielo]
+    branches: [master]
     paths: ['cielo/*.py', 'cielo/planetas/**', '.github/workflows/cielo.yml']
 permissions: {}
 concurrency:
