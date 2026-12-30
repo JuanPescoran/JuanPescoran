@@ -52,12 +52,12 @@ TEXTOS = {
                orbitas=['Cada órbita es un año. Cada estrella, un día con cambios.', 'Cuanto más brilla, más hice ese día.'], van='Van {} días.', brillo='en un día',
                planetas='Planetas: lenguajes', planetas2='Más grande, más commits.', otros='y {} más',
                grupos='Constelaciones: equipos', grupos2='Cada estrella, un repositorio donde subí cambios.', mia='mi cuenta',
-               pie='Se dibuja solo cada día con mis datos públicos de GitHub.', ultimo='Último dibujo:', meses='ene feb mar abr may jun jul ago sep oct nov dic'.split(), miles=' '),
+               botones=[('pagina', 'Mi página', 'noche'), ('repos', 'Repositorios', 'estrellas'), ('linkedin', 'LinkedIn', 'red'), ('idioma', 'In English', 'dia')], meses='ene feb mar abr may jun jul ago sep oct nov dic'.split(), miles=' '),
     'en': dict(total='public contributions since', commits='commits', prs='pull requests', repos='repositories', orgs='organizations', despliegues='deployments', dias='days with changes',
                orbitas=['Each orbit is a year. Each star, a day with changes.', 'The brighter it is, the more I did that day.'], van='{} days so far.', brillo='in one day',
                planetas='Planets: languages', planetas2='The bigger, the more commits.', otros='and {} more',
                grupos='Constellations: teams', grupos2='Each star, a repository I pushed changes to.', mia='my account',
-               pie='It draws itself every day from my public GitHub data.', ultimo='Last drawn:', meses='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(), miles=','),
+               botones=[('pagina', 'My page', 'dia'), ('repos', 'Repositories', 'estrellas'), ('linkedin', 'LinkedIn', 'red'), ('idioma', 'En español', 'noche')], meses='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(), miles=','),
 }
 PLANETA = {'Java': 'java', 'TypeScript': 'typescript', 'Python': 'python', 'Vue': 'vue', 'HTML': 'html', 'C#': 'csharp', 'Dart': 'dart', 'JavaScript': 'javascript', 'Rust': 'rust', 'C++': 'cpp'}
 
@@ -202,9 +202,7 @@ def dibuja(d, lengua, angosto):
         c.texto(24, y, t['planetas'], 26, 'n', '#fff'); c.texto(24, y + 30, t['planetas2'], 18, 'c'); y = planetas(c, d, t, 16, y + 62, 388, 62, 18) + 44
         c.texto(24, y, t['grupos'], 26, 'n', '#fff'); y += 30
         for linea in parte(t['grupos2'], 36): c.texto(24, y, linea, 18, 'c'); y += 25
-        constelaciones(c, d, t, 14, y + 4, 392, 400, 18, 22); y += 400 + 62
-        for linea in parte(t['pie'], 38): c.texto(24, y, linea, 16.5, 'c', '#aab0d0'); y += 23
-        c.texto(24, y, f"{t['ultimo']} {fecha(d['hoy'], t)}", 16.5, 'c', '#aab0d0'); H = y + 30
+        constelaciones(c, d, t, 14, y + 4, 392, 400, 18, 22); H = y + 400 + 34
     else:
         c = cuerpo; c.texto(60, 104, 'Juan Pescoran', 60, 'n', '#fff'); c.pon(f'<text x="60" y="156" class="c" font-size="28" fill="#dfe3f6"><tspan class="n" fill="#ffb4a6" font-size="34">{miles(d["total"], t)}</tspan> {t["total"]} {desde}</text>')
         m = orbitas(c, d, t, 500, 474, 92, 206, 402, .55, -11, 22, 1)
@@ -215,8 +213,7 @@ def dibuja(d, lengua, angosto):
         y = 1070; c.texto(60, y, t['planetas'], 33, 'n', '#fff'); c.texto(60, y + 36, t['planetas2'], 23, 'c'); a = planetas(c, d, t, 44, y + 74, 430, 78, 23)
         c.texto(530, y, t['grupos'], 33, 'n', '#fff'); q = y + 36
         for linea in parte(t['grupos2'], 40): c.texto(530, q, linea, 23, 'c'); q += 31
-        alto = max(430, a - q - 40); constelaciones(c, d, t, 510, q, 440, alto, 22, 27); y = max(a, q + alto + 30) + 46
-        c.texto(60, y, t['pie'], 21, 'c', '#aab0d0'); c.texto(940, y, f"{t['ultimo']} {fecha(d['hoy'], t)}", 21, 'c', '#aab0d0', 'end'); H = y + 46
+        alto = max(430, a - q - 40); constelaciones(c, d, t, 510, q, 440, alto, 22, 27); H = max(a, q + alto + 30) + 34
     l.pon(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {f(H)}" width="{W}" height="{f(H)}" role="img"><title>{limpio(resumen(d, lengua))}</title><style>
 @font-face{{font-family:T;src:url(data:font/woff2;base64,{b64("titulo.woff2")})}}@font-face{{font-family:C;src:url(data:font/woff2;base64,{b64("cuerpo.woff2")})}}
 .n{{font-family:T,system-ui,sans-serif;letter-spacing:-.01em}}.c{{font-family:C,system-ui,sans-serif}}
@@ -232,6 +229,27 @@ def dibuja(d, lengua, angosto):
 <ellipse cx="{W/2}" cy="{352 if angosto else 470}" rx="{W*.62}" ry="{250 if angosto else 360}" fill="url(#neb)"/><ellipse cx="{W*.8}" cy="{f(H*.8)}" rx="{W*.6}" ry="{f(H*.2)}" fill="url(#neb)" opacity=".7"/>''')
     polvo(l, H, 150 if angosto else 300, cuerpo.cajas); l.o += cuerpo.o; l.pon('</g></svg>')
     return '\n'.join(l.o)
+
+def boton(texto, astro):
+    """Una ventanita al mismo cielo, con su astro asomado: va como enlace debajo del dibujo."""
+    W, H = 146, 46
+    if astro == 'estrellas':
+        l = Lienzo(W); p = [(11, 13, 1.5), (24, 9, 1.1), (20, 23, 2.3), (33, 20, 1.2), (12, 35, 1.2), (29, 35, 1.6)]
+        for i, j in ((0, 2), (1, 2), (2, 3), (2, 4), (2, 5)): l.pon(f'<line x1="{p[i][0]}" y1="{p[i][1]}" x2="{p[j][0]}" y2="{p[j][1]}" stroke="#ffb4a6" stroke-opacity=".6" stroke-width=".9"/>')
+        for x, y, r in p: l.pon(f'<circle cx="{x}" cy="{y}" r="{r*3.6:.1f}" fill="url(#h)"/><circle cx="{x}" cy="{y}" r="{r}" fill="#ffc9be"/>')
+        dibujo = '\n'.join(l.o)
+    else:
+        q = 74 if astro == 'red' else 62; dibujo = f'<image href="data:image/webp;base64,{b64("planetas/boton-" + astro + ".webp")}" x="{9-q/2}" y="{25-q/2}" width="{q}" height="{q}"/>'
+    a = random.Random(texto); polvo_ = ''.join(f'<circle cx="{40+a.random()*100:.1f}" cy="{a.random()*46:.1f}" r="{.3+a.random()*.5:.1f}" fill="#fff" opacity="{.2+a.random()*.35:.2f}"/>' for _ in range(9))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img"><title>{limpio(texto)}</title><style>
+@font-face{{font-family:T;src:url(data:font/woff2;base64,{b64("titulo.woff2")})}}
+.luz{{fill:none;stroke:#dfe8ff;stroke-width:1.3;stroke-linecap:round;stroke-dasharray:.09 .91;animation:l 9s linear infinite}}@keyframes l{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}
+@media(prefers-reduced-motion:reduce){{.luz{{display:none}}}}</style><defs>
+<linearGradient id="f" x2="1"><stop stop-color="#0b1230"/><stop offset="1" stop-color="#05060f"/></linearGradient><radialGradient id="h"><stop stop-color="#ff9a88" stop-opacity=".7"/><stop offset="1" stop-color="#ff7c66" stop-opacity="0"/></radialGradient>
+<clipPath id="b"><rect x="1" y="1" width="{W-2}" height="{H-2}" rx="22"/></clipPath></defs>
+<g clip-path="url(#b)"><rect width="{W}" height="{H}" fill="url(#f)"/>{polvo_}{dibujo}</g>
+<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="22" fill="none" stroke="#5a69a8" stroke-opacity=".75"/><rect class="luz" x="1" y="1" width="{W-2}" height="{H-2}" rx="22" pathLength="1"/>
+<text x="44" y="28.4" font-family="T,system-ui,sans-serif" font-size="15" fill="#fff">{limpio(texto)}</text></svg>'''
 
 def parte(t, n):
     o = ['']
@@ -257,7 +275,9 @@ def main():
     for lengua, md in (('es', 'README.md'), ('en', 'EN.md')):
         for angosto in (False, True):
             s = dibuja(d, lengua, angosto); xml.dom.minidom.parseString(s.encode())
-            (salida / 'cielo' / f"{lengua}{'-celular' if angosto else ''}.svg").write_text(s, encoding='utf-8')
+            (salida / 'cielo' / f"{lengua}{'-celular' if angosto else ''}.svg").write_text(s + f"\n<!-- {d['hoy']} -->\n", encoding='utf-8')
+        (salida / 'cielo' / 'botones').mkdir(exist_ok=True)
+        for nombre, texto, astro in TEXTOS[lengua]['botones']: (salida / 'cielo' / 'botones' / f'{lengua}-{nombre}.svg').write_text(boton(texto, astro), encoding='utf-8')
         ruta = salida / md
         if ruta.exists():
             alt = resumen(d, lengua).replace('"', '&quot;')

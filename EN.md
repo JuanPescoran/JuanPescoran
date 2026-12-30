@@ -1,3 +1,8 @@
-<a href="https://juanpescoran.vercel.app/?lang=en"><picture><source media="(max-width: 600px)" srcset="cielo/en-celular.svg"><img width="100%" src="cielo/en.svg" alt="Juan Pescoran. 948 public contributions since 2022: 863 commits, 53 pull requests, 55 repositories, 11 organizations, 77 deployments. Java 179, TypeScript 168, Python 140, Vue 56, HTML 30, C# 24, Dart 17."></picture></a>
+<a href="https://juanpescoran.vercel.app/?lang=en"><picture><source media="(max-width: 600px)" srcset="cielo/en-celular.svg"><img align="top" width="100%" src="cielo/en.svg" alt="Juan Pescoran. 948 public contributions since 2022: 863 commits, 53 pull requests, 55 repositories, 11 organizations, 77 deployments. Java 179, TypeScript 168, Python 140, Vue 56, HTML 30, C# 24, Dart 17."></picture></a>
 
-**[My page](https://juanpescoran.vercel.app/?lang=en)** · [Repositories](https://github.com/JuanPescoran?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/juanpescoran) · [En español](README.md)
+<p align="center">
+<a href="https://juanpescoran.vercel.app/?lang=en"><img src="cielo/botones/en-pagina.svg" width="146" height="46" alt="My page"></a>
+<a href="https://github.com/JuanPescoran?tab=repositories"><img src="cielo/botones/en-repos.svg" width="146" height="46" alt="Repositories"></a>
+<a href="https://www.linkedin.com/in/juanpescoran"><img src="cielo/botones/en-linkedin.svg" width="146" height="46" alt="LinkedIn"></a>
+<a href="README.md"><img src="cielo/botones/en-idioma.svg" width="146" height="46" alt="En español"></a>
+</p>
