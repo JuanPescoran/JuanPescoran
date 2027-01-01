@@ -1,4 +1,4 @@
-<a href="https://juanpescoran.vercel.app/?lang=en"><picture><source media="(max-width: 600px)" srcset="cielo/en-celular.svg"><img align="top" width="100%" src="cielo/en.svg" alt="Juan Pescoran. 1110 public contributions since 2022: 993 commits, 83 pull requests, 58 repositories, 11 organizations, 92 deployments. TypeScript 273, Java 179, Python 163, Vue 56, HTML 32, C# 24, Dart 17."></picture></a>
+<a href="https://juanpescoran.vercel.app/?lang=en"><picture><source media="(max-width: 600px)" srcset="cielo/en-celular.svg"><img align="top" width="100%" src="cielo/en.svg" alt="Juan Pescoran. 1197 public contributions since 2022: 1060 commits, 101 pull requests, 60 repositories, 11 organizations, 135 deployments. TypeScript 305, Java 179, Python 166, Vue 56, JavaScript 50, HTML 30, C# 24."></picture></a>
 
 <p align="center">
 <a href="https://juanpescoran.vercel.app/?lang=en"><img src="cielo/botones/en-pagina.svg" width="146" height="46" alt="My page"></a>
